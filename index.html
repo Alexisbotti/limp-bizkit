@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <title>Limp Bizkit</title>
+</head>
+<body>
+
+    <header class="header">
+        <!-- Reemplazá limpbizkit.jpg con tu foto de fondo -->
+        <div class="header__overlay"></div>
+        <img src="title.png" alt="Limp Bizkit" class="header__logo">
+        <p class="header__tagline">Nu Metal · Jacksonville, FL · Est. 1994</p>
+        <nav class="navbar">
+            <ul class="navbar__list">
+                <li><a class="navbar__link" href="#biografia">Biografía</a></li>
+                <li><a class="navbar__link" href="#integrantes">Integrantes</a></li>
+                <li><a class="navbar__link" href="#discografia">Discografía</a></li>
+                <li><a class="navbar__link" href="#multimedia">Multimedia</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="biografia" class="section">
+        <div class="section__inner">
+            <span class="section__label">Historia</span>
+            <h2 class="section__title">Biografía</h2>
+
+            <p class="section__text">
+                Limp Bizkit es una banda estadounidense de nu metal y rap rock formada
+                en 1994 en Jacksonville, Florida. El grupo fue creado por Fred Durst,
+                Sam Rivers y John Otto, quienes más tarde incorporaron al guitarrista
+                Wes Borland y al DJ Lethal. Desde sus comienzos, la banda se destacó
+                por combinar guitarras pesadas, influencias del hip hop y una fuerte
+                presencia escénica que la convirtió en una de las agrupaciones más
+                representativas del movimiento nu metal de finales de los años noventa.
+            </p>
+
+            <div class="bio__image-wrap">
+                <img src="miembros.jpg" alt="Limp Bizkit - Foto grupal" class="bio__image">
+                <span class="bio__image-caption">Limp Bizkit en su formación clásica</span>
+            </div>
+
+            <p class="section__text">
+                El reconocimiento internacional llegó con el álbum <em>"Significant Other"</em>
+                en 1999, que incluyó éxitos como "Nookie", "Break Stuff" y
+                "Re-Arranged". Poco después, el lanzamiento de <em>"Chocolate Starfish and
+                the Hot Dog Flavored Water"</em> consolidó su popularidad mundial gracias a
+                canciones como "Rollin'" y "My Way". Durante esa época, Limp Bizkit
+                encabezó festivales, realizó giras internacionales y vendió millones
+                de discos en todo el mundo.
+            </p>
+
+            <p class="section__text">
+                A lo largo de su carrera, la banda atravesó distintos cambios en su
+                formación y períodos de pausa, pero siempre mantuvo una base de fans
+                muy fiel. Su estilo musical, caracterizado por la mezcla de metal,
+                rap, rock alternativo y elementos electrónicos, influyó en numerosas
+                bandas de la época. En la actualidad, Limp Bizkit continúa realizando
+                conciertos y lanzando nueva música, manteniéndose como una de las
+                bandas más reconocidas e influyentes de la historia del nu metal.
+            </p>
+        </div>
+    </section>
+
+    <section id="integrantes" class="section section--dark">
+        <div class="section__inner">
+            <span class="section__label">Formación</span>
+            <h2 class="section__title">Integrantes</h2>
+
+            <div class="members__grid">
+
+                <article class="member-card">
+                    <div class="member-card__photo-wrap">
+                        <img src="fred.jpg" alt="Fred Durst" class="member-card__photo">
+                        <div class="member-card__photo-placeholder">FD</div>
+                    </div>
+                    <div class="member-card__info">
+                        <h3 class="member-card__name">Fred Durst</h3>
+                        <span class="member-card__role">Voz</span>
+                        <p class="member-card__bio">
+                            Vocalista y líder de la banda. Conocido por su gorra roja y su explosiva
+                            presencia en el escenario, Durst es el rostro y la voz que definió el sonido de Limp Bizkit.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="member-card">
+                    <div class="member-card__photo-wrap">
+                        <img src="wes.jpg" alt="Wes Borland" class="member-card__photo">
+                        <div class="member-card__photo-placeholder">WB</div>
+                    </div>
+                    <div class="member-card__info">
+                        <h3 class="member-card__name">Wes Borland</h3>
+                        <span class="member-card__role">Guitarra</span>
+                        <p class="member-card__bio">
+                            Guitarrista principal, famoso por sus elaborados maquillajes y disfraces en escena.
+                            Su estilo único de guitarra de 7 cuerdas es la columna vertebral del sonido de la banda.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="member-card">
+                    <div class="member-card__photo-wrap">
+                        <img src="sam.jpg" alt="Sam Rivers" class="member-card__photo">
+                        <div class="member-card__photo-placeholder">SR</div>
+                    </div>
+                    <div class="member-card__info">
+                        <h3 class="member-card__name">Sam Rivers</h3>
+                        <span class="member-card__role">Bajo</span>
+                        <p class="member-card__bio">
+                            Bajista y primo de John Otto. Junto con el baterista, forma la base rítmica
+                            que impulsa el groove característico de la banda.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="member-card">
+                    <div class="member-card__photo-wrap">
+                        <img src="john.jpg" alt="John Otto" class="member-card__photo">
+                        <div class="member-card__photo-placeholder">JO</div>
+                    </div>
+                    <div class="member-card__info">
+                        <h3 class="member-card__name">John Otto</h3>
+                        <span class="member-card__role">Batería</span>
+                        <p class="member-card__bio">
+                            Baterista y uno de los miembros fundadores. Su estilo combina el poder del metal
+                            con los ritmos sincopados del hip hop, dándole a la banda su groove inconfundible.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="member-card">
+                    <div class="member-card__photo-wrap">
+                        <img src="djlethal.jpg" alt="DJ Lethal" class="member-card__photo">
+                        <div class="member-card__photo-placeholder">DJ</div>
+                    </div>
+                    <div class="member-card__info">
+                        <h3 class="member-card__name">DJ Lethal</h3>
+                        <span class="member-card__role">Turntables</span>
+                        <p class="member-card__bio">
+                            DJ y productor que aporta los elementos de hip hop y electrónica al sonido de la banda.
+                            Exmiembro de House of Pain, se unió a Limp Bizkit en 1996.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="discografia" class="section">
+        <div class="section__inner">
+            <span class="section__label">Álbumes</span>
+            <h2 class="section__title">Discografía</h2>
+
+            <div class="albums__grid">
+
+                <div class="album-card">
+                    <div class="album-card__cover-wrap">
+                        <img src="album1.jpg" alt="Three Dollar Bill, Y'all" class="album-card__cover">
+                        <div class="album-card__cover-placeholder">&#9835;</div>
+                    </div>
+                    <div class="album-card__info">
+                        <h3 class="album-card__title">Three Dollar Bill, Y'all</h3>
+                        <span class="album-card__year">1997</span>
+                    </div>
+                </div>
+
+                <!-- ALBUM 2 -->
+                <div class="album-card album-card--featured">
+                    <div class="album-card__cover-wrap">
+                        <img src="album2.jpg" alt="Significant Other" class="album-card__cover">
+                        <div class="album-card__cover-placeholder">&#9835;</div>
+                    </div>
+                    <div class="album-card__info">
+                        <h3 class="album-card__title">Significant Other</h3>
+                        <span class="album-card__year">1999</span>
+                        <span class="album-card__badge">Disco de platino</span>
+                    </div>
+                </div>
+
+                <!-- ALBUM 3 -->
+                <div class="album-card album-card--featured">
+                    <div class="album-card__cover-wrap">
+                        <img src="album3.jpg" alt="Chocolate Starfish..." class="album-card__cover">
+                        <div class="album-card__cover-placeholder">&#9835;</div>
+                    </div>
+                    <div class="album-card__info">
+                        <h3 class="album-card__title">Chocolate Starfish...</h3>
+                        <span class="album-card__year">2000</span>
+                        <span class="album-card__badge">Disco de diamante</span>
+                    </div>
+                </div>
+
+                <div class="album-card">
+                    <div class="album-card__cover-wrap">
+                        <img src="album4.jpg" alt="Results May Vary" class="album-card__cover">
+                        <div class="album-card__cover-placeholder">&#9835;</div>
+                    </div>
+                    <div class="album-card__info">
+                        <h3 class="album-card__title">Results May Vary</h3>
+                        <span class="album-card__year">2003</span>
+                    </div>
+                </div>
+
+                <div class="album-card">
+                    <div class="album-card__cover-wrap">
+                        <img src="album5.jpg" alt="The Unquestionable Truth" class="album-card__cover">
+                        <div class="album-card__cover-placeholder">&#9835;</div>
+                    </div>
+                    <div class="album-card__info">
+                        <h3 class="album-card__title">The Unquestionable Truth</h3>
+                        <span class="album-card__year">2005</span>
+                    </div>
+                </div>
+
+                <div class="album-card">
+                    <div class="album-card__cover-wrap">
+                        <img src="album6.jpg" alt="Gold Cobra" class="album-card__cover">
+                        <div class="album-card__cover-placeholder">&#9835;</div>
+                    </div>
+                    <div class="album-card__info">
+                        <h3 class="album-card__title">Gold Cobra</h3>
+                        <span class="album-card__year">2011</span>
+                    </div>
+                </div>
+
+                <div class="album-card">
+                    <div class="album-card__cover-wrap">
+                        <img src="album7.jpg" alt="Still Sucks" class="album-card__cover">
+                        <div class="album-card__cover-placeholder">&#9835;</div>
+                    </div>
+                    <div class="album-card__info">
+                        <h3 class="album-card__title">Still Sucks</h3>
+                        <span class="album-card__year">2021</span>
+                        <span class="album-card__badge">Último álbum</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="multimedia" class="section section--dark">
+        <div class="section__inner">
+            <span class="section__label">Galería</span>
+            <h2 class="section__title">Multimedia</h2>
+
+            <div class="gallery__grid">
+
+                <div class="gallery__item gallery__item--wide">
+                    <img src="foto1.jpg" alt="Limp Bizkit en vivo" class="gallery__img foto1">
+                    <div class="gallery__img-placeholder">Foto 1 — En vivo</div>
+                    <div class="gallery__caption">En vivo — Woodstock 1999</div>
+                </div>
+
+                <div class="gallery__item">
+                    <img src="foto2.jpg" alt="Fred Durst" class="gallery__img">
+                    <div class="gallery__img-placeholder">Foto 2</div>
+                    <div class="gallery__caption">Fred Durst</div>
+                </div>
+
+                <div class="gallery__item">
+                    <img src="foto3.jpg" alt="Wes Borland" class="gallery__img">
+                    <div class="gallery__img-placeholder">Foto 3</div>
+                    <div class="gallery__caption">Wes Borland</div>
+                </div>
+
+                <div class="gallery__item">
+                    <img src="foto4.jpg" alt="Backstage" class="gallery__img">
+                    <div class="gallery__img-placeholder">Foto 4</div>
+                    <div class="gallery__caption">Backstage</div>
+                </div>
+
+                <div class="gallery__item">
+                    <img src="foto5.jpg" alt="Gira mundial" class="gallery__img">
+                    <div class="gallery__img-placeholder">Foto 5</div>
+                    <div class="gallery__caption">Gira mundial 2000</div>
+                </div>
+
+                <div class="gallery__item gallery__item--wide">
+                    <img src="foto6.jpg" alt="Banda completa" class="gallery__img foto6">
+                    <div class="gallery__img-placeholder">Foto 6 — Banda completa</div>
+                    <div class="gallery__caption">Banda completa, 2021</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <img src="title.png" alt="Limp Bizkit" class="footer__logo">
+        <p class="footer__copy">&copy; 2026 — Sitio de fans. No oficial.</p>
+        <p class="footer__credits">Jacksonville, Florida · Nu Metal · Est. 1994</p>
+    </footer>
+
+</body>
+</html>
